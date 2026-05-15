@@ -1,0 +1,3 @@
+<?php $title='Panier | AutoPieces Express'; include __DIR__.'/../includes/header.php'; ?>
+<main class="container section"><h1>Votre panier</h1><div class="cart-layout"><section><article class="cart-item"><img loading="lazy" src="https://placehold.co/180x140/111/F5F5F5?text=Produit" alt="Produit"><div><h3>Plaquettes de frein premium</h3><p>Réf: APEX-BRK-4490</p><p>89,90 €</p></div><div><input type="number" value="1" min="1"></div></article></section><aside class="order-box"><h3>Résumé</h3><p>Sous-total <strong>89,90 €</strong></p><p>Livraison <strong>6,90 €</strong></p><hr><p>Total <strong>96,80 €</strong></p><a class="btn w100" href="/commande">Passer à la commande</a></aside></div></main>
+<?php include __DIR__.'/../includes/footer.php'; ?>
