@@ -5,4 +5,5 @@ if($_SERVER['REQUEST_METHOD']==='POST'){
     if($admin && password_verify($_POST['password']??'', $admin['password'])){$_SESSION['admin_id']=$admin['id'];header('Location:/admin/index.php');exit;}
     $err='Identifiants invalides';
 }
-?><form method="post"><h1>Connexion admin</h1><?php if(!empty($err)) echo $err; ?><input name="email" type="email" required><input type="password" name="password" required><button>Se connecter</button></form>
+?>
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Connexion admin</title><link rel="stylesheet" href="/assets/css/admin.css"></head><body class="admin-login-body"><main class="admin-login-card"><h1>AutoPieces Express</h1><p>Connexion à l’espace administrateur</p><?php if(!empty($err)) echo '<div class="alert">'.$err.'</div>'; ?><form method="post"><input name="email" type="email" placeholder="Email administrateur" required><input type="password" name="password" placeholder="Mot de passe" required><button>Se connecter</button></form></main></body></html>
